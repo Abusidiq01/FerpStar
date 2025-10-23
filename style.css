@@ -1,0 +1,580 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Chivo+Mono:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bevan:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One&display=swap');
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "Chivo Mono", monospace;
+}
+body {
+    background-image: linear-gradient(to top right, #B8E2FF, #0696F1, #B8E2FF, #B8E2FF, #0696F1);
+
+}
+
+/* NAVIGATION - BAR */
+
+body .navbar {
+    margin: 2% 10%;
+}
+.navbar  {
+    background-color: #EFF8FF;
+    width: 80%;
+    height: 55px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 30px;
+}
+.navbar div:first-child {
+    margin-left: 30px;
+}
+.navbar div:first-child img {
+    height: 30px;
+}
+.navbar aside a {
+    padding: 15px 12px;
+    text-align: center;
+    text-decoration: none;
+    color: #000;
+    font-size: 17px;
+    cursor: pointer;
+}
+.navbar aside a:hover {
+    padding: 13px 12px;
+    border-radius: 5px;
+    text-align: center;
+    background-color: #0696F1;
+    text-decoration: none;
+    color: #fff;
+    font-size: 17px;
+    cursor: pointer;
+}
+.navbar div:last-child {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-right: 30px;
+}
+.navbar div:last-child aside:nth-child(1) {
+    list-style: none;
+    display: flex;
+    gap: 2px;
+}
+.navbar div:last-child aside:nth-child(2) {
+    background-color: #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 35px;
+    width: 14rem;
+    padding: 2px 10px;
+    border-radius: 10px;
+}
+.navbar div:last-child aside:nth-child(2) input {
+    outline: none;
+    border: none;
+}
+.navbar div:last-child aside:nth-child(2) input::placeholder {
+    font-size: 15px;
+    font-weight: 400;
+    color: #000;
+}
+.navbar div:last-child aside:nth-child(2) img {
+    height: 14px;
+}
+.navbar div:last-child aside:nth-child(3) input {
+    height: 35px;
+    width: 85px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background-color: #0696F1;
+    color: #fff;
+    cursor: pointer; 
+}
+.navbar div:last-child aside:nth-child(3) input:hover {
+    height: 35px;
+    width: 85px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background-color: #000;
+    color: #0696F1;
+    cursor: pointer; 
+}
+
+/*  TALENT & BRAND */
+
+.ladystar {
+    height: 60px;
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.ladystar div:first-child img {
+    height: 30px;
+}
+.ladystar div:last-child {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+.ladystar div:last-child img {
+    margin-top: -6px;
+    height: 10px;
+}
+.ladystar div:last-child p {
+    font-size: 10px;
+}
+
+
+/*  MAIN - CONTENT */
+
+.intro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    margin-top: -20px;
+}
+.intro div:first-child {
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.intro div:first-child h1 {
+    /* font-family: "Bevan", serif; */
+    font-family: "Bowlby One", sans-serif;
+    font-weight: 300;
+    font-size: 100px;
+    /* font-weight: bolder; */
+}
+.intro div:first-child h1:nth-child(2) {
+    color: #0696F1;
+    margin-top: -70px;
+    /* text-shadow: 4px 4px 4px black; */
+}
+.intro div:first-child p {
+    font-weight: 500;
+}
+.intro div:last-child {
+    margin-top: 30px;
+}
+.intro div:last-child input {
+    height: 50px;
+    width: 220px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background-color: #0696F1;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+}
+.intro div:last-child input:hover {
+    height: 50px;
+    width: 220px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background-color: #fff;
+    color: #0696F1;
+    font-size: 18px;
+    cursor: pointer;
+}
+.waitlist {
+    margin: 50px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.waitlist div {
+    height: 230px;
+    width: 240px;
+    background-color: rgba(128, 128, 128, 0.096);
+    border: 2px solid #0696F1;
+    border-radius: 20px;
+    padding: 15px;
+    /* background: linear-gradient(to top right, #0696F1, #B8E2FF, #B8E2FF,); */
+}
+.waitlist div aside img {
+    height: 40px;
+}
+.waitlist div aside h1 {
+    font-size: 23px;
+    margin-top: 10px;
+    color: #0696F1;
+    font-weight: bolder;
+}
+.waitlist div aside:nth-child(2) p a {
+    margin-top: 5px;
+    font-size: 15px;
+}
+.waitlist div aside:nth-child(3) {
+    margin-top: 30px;
+
+}
+.waitlist div aside:nth-child(3) p a {
+    font-size: 13px;
+    color: #0696F1;
+    text-decoration: none;
+}
+.waitlist div aside:nth-child(3) p img {
+    margin-bottom: -2px;
+    height: 10px;
+}
+
+/* PROFILE */
+
+.profile {
+    background-color: #fff;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    margin: 50px  0px;
+    color: #fff;
+}
+.profile div {
+    background-color: #084372;
+    height: 250px;
+    width: 230px;
+    margin: 50px 0px;
+}
+
+.group3 {
+    position: relative;
+    transition: 3s;
+    overflow: hidden;
+}
+.group3 main img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    left: -100%;
+    transition: left .7s ease-out;
+    z-index: 1;
+}
+.group3:hover main img {
+    left: 0;
+}
+.group3 aside {
+    position: absolute;
+    /* inset: 0; */
+    width: 100%;
+    height: 100%;
+    right: 20px;
+    transition: right .7s ease-out;
+    z-index: 2;
+}
+.group3:hover aside {
+    right: -100%;
+}
+.group3 aside {
+    position: absolute;
+}
+.group3 .img img {
+    margin-left: -90px;
+}
+
+/*  animation-name: myAnimation;
+    animation-duration: 4s;
+    animation-timing-function: ease-out;
+    animation-direction: alternate;
+    transform: translateX(230px);
+    transition: 3s;
+} */
+/* .profile div:first-child aside:hover {
+    cursor: pointer;
+    animation-name: myAnimation;
+    animation-duration: 4s;
+    animation-timing-function: ease-out;
+    animation-direction: alternate;
+    transition: 3s;
+} */
+
+/* .profile div:first-child aside:hover {
+    background: url(./images/img1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 230px;
+    cursor: pointer;
+    text-align: center;
+    color: #0e90e0;
+}
+.profile div:nth-child(2) aside:hover {
+    background: url(./images/img2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 230px;
+    cursor: pointer;
+    text-align: center;
+    color: #0e90e0;
+} */
+
+/* .profile div:last-child aside:hover {
+    background: url(./images/img3.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100%;
+    width: 230px;
+    cursor: pointer;
+    text-align: center;
+    color: #0e90e0;
+} */
+
+/* container 3 */
+
+.profile div aside {
+    height: 250px;
+    width: 210px;
+    background-color: #0696F1 !important;
+    border-radius: 0px 20px 20px 0px;
+    padding: 15px;
+}
+
+
+/* .profile div aside:hover {
+    height: 250px;
+    width: 230px;
+    background-color: #0696F1;
+    border-radius: 0;
+    padding: 15px;
+    animation: drive 3s ease-out 1 alternate both;
+} */
+
+
+.profile div aside p {
+    margin-top: 5px;
+}
+.profile div aside img {
+    height: 50px;
+    margin-top: 35px;
+}
+.profile div:nth-child(2) aside img {
+    margin-top: 20px;
+}
+
+
+.imgtalent {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+.imgtalent div {
+    height: 450px;
+    width: 80%;
+    background-color: #0696F1;
+    border-radius: 30px;
+    box-shadow: 0 10px 10px 0 #78CBFF80;
+}
+.imgtalent div aside:first-child {
+    height: 350px;
+    width: 100%;
+    background: url(./images/img1.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imgtalent div aside:first-child main {
+    color: #fff;
+    width: 50%;
+    text-align: center;
+}
+.imgtalent div aside:first-child main h1 {
+    font-weight: 900;
+}
+.imgtalent div aside:last-child input {
+    height: 50px;
+    width: 220px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background-color: #fff;
+    color: #000;
+    font-size: 18px;
+    display: flex;
+    justify-self: center;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.imgtalent div aside:last-child input:hover {
+    height: 50px;
+    width: 220px;
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    background-color: #000;
+    color: #fff;
+    font-size: 18px;
+    display: flex;
+    justify-self: center;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.end {
+    height: 500px;
+    /* margin: 2% 10%; */
+    padding: 2% 10%;
+    color: #fff;
+    background-color: #0696F1;
+}
+.end div:nth-child(1) {
+    height: 150px;
+    border-bottom: 1px dotted #E5EFFF ;
+}
+.end div:nth-child(1) aside:nth-child(2) {
+    margin-top: 20px;
+    padding-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.end div:nth-child(1) aside:nth-child(2) p {
+    font-size: 13px;
+}
+.end div:nth-child(2) {
+    height: 200px;
+    margin: 20px 0px;
+    border-bottom: 1px dotted #E5EFFF ;
+    display: flex;
+}
+.end div:nth-child(2) aside:first-child h1 {
+    font-size: 35px;
+}
+.end div:nth-child(2) aside:first-child p {
+    margin-top: 25px;
+    font-size: 13px;
+}
+.end div:nth-child(2) aside:first-child div {
+    display: flex;
+    gap: 20px;
+    margin-top: 45px;
+}
+.end div:nth-child(2) aside:first-child div main {
+    padding: 2px 20px;
+    border-radius: 20px;
+}
+.end div:nth-child(2) aside:first-child div main:first-child {
+    background-color: #78CBFF;
+    display: flex;
+    align-items: center;
+}
+.end div:nth-child(2) aside:first-child div main:first-child:hover {
+    background-color: #0e90e0;
+    display: flex;
+    align-items: center;
+}
+.end div:nth-child(2) aside:first-child div main:last-child {
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+}
+.end div:nth-child(2) aside:first-child div main:last-child:hover {
+    background-color: #0e90e0;
+    display: flex;
+    align-items: center;
+}
+.end div:nth-child(2) aside:first-child div main:last-child input {
+    color: #0696F1;
+}
+.end div:nth-child(2) aside:first-child div main:last-child input:hover {
+    color: #fff;
+}
+.end input {
+    border: none;
+    height: 35px;
+    width: 140px;
+    background-color: #0697f100;
+    color: white;
+    margin: 0 -10px;
+    cursor: pointer;
+}
+.end div:nth-child(2) aside:last-child {
+    margin: 20px 0px;
+    margin-left: 60px;
+}
+.end a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+}
+.end th {
+    padding: 3px 35px;
+    text-align: left;
+}
+.end td {
+    padding: 4px 10px;
+}
+.end div:last-child p {
+    font-size: 13px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* @keyframes drive {
+    from {
+        transform: translateX(-230px);
+        border-radius: 0px 40px 40px 0px;
+    } to {
+        transform: translateX(0);
+        border-radius: 0;
+    }
+} */
+/* @keyframes myAnimation {
+    from {
+        background: url(./images/img1.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        transform: translateX(-230px);
+    } to {
+        background: url(./images/img1.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        height: 100%;
+        width: 230px;
+        transform: translateX(0);
+    }
+} */
